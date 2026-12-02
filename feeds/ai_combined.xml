@@ -3,7 +3,24 @@
     <title>AI Combined Feed</title>
     <link>https://github.com</link>
     <description>Combined feed: AI Combined Feed</description>
-    <lastBuildDate>Tue, 01 Dec 2026 00:12:51 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:16:45 +0000</lastBuildDate>
+    <item>
+      <title>Quoting Josh Dunsterville</title>
+      <link>https://simonwillison.net/2026/Dec/1/josh-dunsterville/</link>
+      <description>&lt;blockquote cite=&quot;https://twitter.com/neversitdull/status/2127633937069682742&quot;&gt;&lt;p&gt;Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p class=&quot;cite&quot;&gt;&amp;mdash; &lt;a href=&quot;https://twitter.com/neversitdull/status/2127633937069682742&quot;&gt;Josh Dunsterville&lt;/a&gt;, responding to &lt;a href=&quot;https://grok.com/news/cursor-is-now-grok-build&quot;&gt;Cursor is now Grok Build&lt;/a&gt;&lt;/p&gt;
+
+    &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/grok&quot;&gt;grok&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/cursor&quot;&gt;cursor&lt;/a&gt;&lt;/p&gt;</description>
+      <guid>https://simonwillison.net/2026/Dec/1/josh-dunsterville/</guid>
+      <pubDate>2026-12-01T16:10:18+00:00</pubDate>
+    </item>
+    <item>
+      <title>OpenAI’s manifestos 📜, Anthropic delays pretraining ⏳, Google flips Anthropic 📈</title>
+      <link>https://tldr.tech/ai/2026-12-01</link>
+      <description/>
+      <guid>https://tldr.tech/ai/2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Gemini account bans 🛑, Nvidia Auto-ontology 🧠, Claude sabotage rumors 🥷</title>
       <link>https://tldr.tech/ai/2026-11-30</link>
@@ -12,10 +29,9 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison</title>
+      <title>Lenny's Podcast: Coding is solved—now what do we do?</title>
       <link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
-      <description>&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do&quot;&gt;Lenny&amp;#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to &lt;a href=&quot;https://simonwillison.net/2026/Apr/2/lennys-podcast/&quot;&gt;our conversation back in April&lt;/a&gt;. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.&lt;/p&gt;
+      <description>&lt;p&gt;I made &lt;a href=&quot;https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do&quot;&gt;my second appearance&lt;/a&gt; on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to &lt;a href=&quot;https://simonwillison.net/2026/Apr/2/lennys-podcast/&quot;&gt;our conversation back in April&lt;/a&gt;. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.&lt;/p&gt;
 &lt;p&gt;At one point Lenny asked me if I think we will continue to need experienced engineers, and I said:&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...]&lt;/p&gt;
@@ -53,9 +69,8 @@ I made my second appearance on Lenny Rachitsky's podcast this morning (recorded 
 &lt;li&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=4099s&quot;&gt;1:08:19&lt;/a&gt; Prediction check: mid-career engineers in the most trouble (not sure, it may be juniors instead)&lt;/li&gt;
 &lt;li&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=4208s&quot;&gt;1:10:08&lt;/a&gt; Prediction check: kākāpō will have an outstanding breeding season (spectacular)&lt;/li&gt;
 &lt;/ul&gt;
-
-
-    &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/prompt-injection&quot;&gt;prompt-injection&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/generative-ai&quot;&gt;generative-ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/llms&quot;&gt;llms&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/podcast-appearances&quot;&gt;podcast-appearances&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/coding-agents&quot;&gt;coding-agents&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/deep-blue&quot;&gt;deep-blue&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/november-2025-inflection&quot;&gt;november-2025-inflection&lt;/a&gt;&lt;/p&gt;</description>
+    
+        &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/prompt-injection&quot;&gt;prompt-injection&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/generative-ai&quot;&gt;generative-ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/llms&quot;&gt;llms&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/podcast-appearances&quot;&gt;podcast-appearances&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/coding-agents&quot;&gt;coding-agents&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/deep-blue&quot;&gt;deep-blue&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/november-2025-inflection&quot;&gt;november-2025-inflection&lt;/a&gt;&lt;/p&gt;</description>
       <guid>https://simonwillison.net/2026/Nov/29/lennys-podcast/</guid>
       <pubDate>2026-11-29T23:58:09+00:00</pubDate>
     </item>
@@ -319,6 +334,17 @@ GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use
         &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/browsers&quot;&gt;browsers&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/open-source&quot;&gt;open-source&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/rust&quot;&gt;rust&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/webassembly&quot;&gt;webassembly&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/generative-ai&quot;&gt;generative-ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/llms&quot;&gt;llms&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/andreas-kling&quot;&gt;andreas-kling&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/ladybird&quot;&gt;ladybird&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/coding-agents&quot;&gt;coding-agents&lt;/a&gt;&lt;/p&gt;</description>
       <guid>https://simonwillison.net/2026/Nov/23/ladybird/</guid>
       <pubDate>2026-11-23T21:46:35+00:00</pubDate>
+    </item>
+    <item>
+      <title>llm-glm 0.1</title>
+      <link>https://simonwillison.net/2026/Nov/23/llm-glm/</link>
+      <description>&lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href=&quot;https://github.com/simonw/llm-glm/releases/tag/0.1&quot;&gt;llm-glm 0.1&lt;/a&gt;&lt;/p&gt;
+        &lt;p&gt;See &lt;a href=&quot;https://simonwillison.net/2026/Nov/23/glm-54/&quot;&gt;my coverage of GLM 5.4&lt;/a&gt;.&lt;/p&gt;
+    
+    
+        &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/llm&quot;&gt;llm&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/generative-ai&quot;&gt;generative-ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/glm&quot;&gt;glm&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/ai-in-china&quot;&gt;ai-in-china&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/llms&quot;&gt;llms&lt;/a&gt;&lt;/p&gt;</description>
+      <guid>https://simonwillison.net/2026/Nov/23/llm-glm/</guid>
+      <pubDate>2026-11-23T20:19:15+00:00</pubDate>
     </item>
     <item>
       <title>datasette-charts 0.1a0</title>
@@ -965,39 +991,6 @@ Meta AI just launched their entry in the Claude Haiku/GPT Luna category: Muse Em
       <pubDate>2026-11-10T07:28:21+00:00</pubDate>
     </item>
     <item>
-      <title>Quoting Prompting Claude Fable 5.2</title>
-      <link>https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/</link>
-      <description>&lt;blockquote cite=&quot;https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2#say-who-owns-the-code&quot;&gt;&lt;p&gt;Claude Fable 5.2 pays close attention to who owns the code it works on. In Anthropic’s testing on small coding tasks, the model tended to add to the existing structure when the prompt said nothing about ownership or presented the code base as someone else’s, even when that duplicated existing code. When the prompt said the code base was the model’s own, it often consolidated duplicated code and sometimes made related fixes without being asked.&lt;/p&gt;
-&lt;p&gt;If you want the model to improve the structure as it works, say that the code is its own:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;code&gt;You are the owner and long-term maintainer of this codebase, and its design is up to you.&lt;/code&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;The ownership sentence makes the model much more likely to consolidate duplicated code into one shared function. In Anthropic’s testing on small coding tasks, the model consolidated duplicated code in under 10 percent of runs without the sentence and in about 75 percent of runs with it.&lt;/p&gt;&lt;/blockquote&gt;
-&lt;p class=&quot;cite&quot;&gt;&amp;mdash; &lt;a href=&quot;https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2#say-who-owns-the-code&quot;&gt;Prompting Claude Fable 5.2&lt;/a&gt;, Anthropic documentation&lt;/p&gt;
-
-    &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/prompt-engineering&quot;&gt;prompt-engineering&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/generative-ai&quot;&gt;generative-ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/llms&quot;&gt;llms&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/anthropic&quot;&gt;anthropic&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/claude-mythos-fable&quot;&gt;claude-mythos-fable&lt;/a&gt;&lt;/p&gt;</description>
-      <guid>https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/</guid>
-      <pubDate>2026-11-10T05:34:14+00:00</pubDate>
-    </item>
-    <item>
-      <title>Yonkers Rises</title>
-      <link>https://simonwillison.net/2026/Nov/10/yonkers-rises/</link>
-      <description>&lt;p&gt;&lt;strong&gt;Tool:&lt;/strong&gt; &lt;a href=&quot;https://tools.simonwillison.net/yonkers-rises&quot;&gt;Yonkers Rises&lt;/a&gt;&lt;/p&gt;
-        &lt;p&gt;I realized I didn't know where Yonkers was, so I looked it up on Google Maps and then, to help embed its location and shape in my head (and to try out Claude Fable 5.2's 3D modeling and animation skills), I &lt;a href=&quot;https://claude.ai/share/97443910-2e0a-4e17-9b9e-11d14d8ff65c&quot;&gt;prompted Fable 5.2 Medium&lt;/a&gt; to:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;code&gt;Make a three js animation where yonkers stands up as a big mech (cool stand up motion) and átomos around manhattan and queens and Brooklyn, use openstreetmap mapping data&lt;/code&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;It correctly deduced that &quot;átomos&quot; was a mobile keyboard typo for &quot;stomps&quot;:&lt;/p&gt;
-&lt;video controls=&quot;controls&quot; height=&quot;360&quot; poster=&quot;https://static.simonwillison.net/static/2026/yonkers.webp&quot; preload=&quot;none&quot; width=&quot;572&quot;&gt;
-  &lt;source src=&quot;https://static.simonwillison.net/static/2026/yonkers-large.mp4&quot; type=&quot;video/mp4&quot; /&gt;
-&lt;/video&gt;
-    
-    
-        &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/three-js&quot;&gt;three-js&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/llms&quot;&gt;llms&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/generative-ai&quot;&gt;generative-ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/yonkers-rising&quot;&gt;yonkers-rising&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/claude-mythos-fable&quot;&gt;claude-mythos-fable&lt;/a&gt;&lt;/p&gt;</description>
-      <guid>https://simonwillison.net/2026/Nov/10/yonkers-rises/</guid>
-      <pubDate>2026-11-10T03:53:04+00:00</pubDate>
-    </item>
-    <item>
       <title>Anthropic launches roadshow for proposed initial public offering</title>
       <link>https://www.anthropic.com/news/roadshow-launch</link>
       <description>Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.</description>
@@ -1052,13 +1045,6 @@ Meta AI just launched their entry in the Claude Haiku/GPT Luna category: Muse Em
       <description/>
       <guid>https://tldr.tech/ai/2026-11-04</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Claude Message Threads 🧵, Astra 6.2 spotted 👀, Anthropic nears RSI 🔄</title>
-      <link>https://tldr.tech/ai/2026-11-03</link>
-      <description/>
-      <guid>https://tldr.tech/ai/2026-11-03</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Zombie Agents, Vampire Models, Witch Hunts, and the Mummy's Curse: AI Fears for Halloween 2026</title>
