@@ -3,7 +3,40 @@
     <title>AI Combined Feed</title>
     <link>https://github.com</link>
     <description>Combined feed: AI Combined Feed</description>
-    <lastBuildDate>Sat, 05 Dec 2026 19:26:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:26:49 +0000</lastBuildDate>
+    <item>
+      <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
+      <description>&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=K3cf-0cBg9A&quot;&gt;Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+A video introduction to &lt;a href=&quot;https://agent.datasette.io/&quot;&gt;Datasette Agent&lt;/a&gt;, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.&lt;/p&gt;
+&lt;p&gt;This demo also shows Datasette Agent's integration with &lt;a href=&quot;https://charts.datasette.io/&quot;&gt;Datasette Charts&lt;/a&gt;, including asking the agent to add annotations to a chart to explain a gap in the visualized data.&lt;/p&gt;
+&lt;p&gt;I recorded the video using the &lt;a href=&quot;https://agent.datasette.io/&quot;&gt;agent.datasette.io&lt;/a&gt; preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+
+&lt;p&gt;I've also updated the &lt;a href=&quot;https://datasette.io/&quot;&gt;datasette.io&lt;/a&gt; homepage to show the advent calendar:&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;The homepage now shows a grid of days, with 1 through 5 occupied by thumbnails of videos and the rest currently empty. At the top of the page is the most recent video - the Datasette Agent one - complete with a text description.&quot; src=&quot;https://static.simonwillison.net/static/2026/datasette-advent.webp&quot; /&gt;
+
+
+    &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/sqlite&quot;&gt;sqlite&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/youtube&quot;&gt;youtube&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/datasette&quot;&gt;datasette&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/generative-ai&quot;&gt;generative-ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/llms&quot;&gt;llms&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/datasette-agent&quot;&gt;datasette-agent&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/datasette-charts&quot;&gt;datasette-charts&lt;/a&gt;&lt;/p&gt;</description>
+      <guid>https://simonwillison.net/2026/Dec/5/datasette-agent/</guid>
+      <pubDate>2026-12-05T23:57:34+00:00</pubDate>
+    </item>
+    <item>
+      <title>datasette-llm 0.2a0</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-llm/</link>
+      <description>&lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href=&quot;https://github.com/datasette/datasette-llm/releases/tag/0.2a0&quot;&gt;datasette-llm 0.2a0&lt;/a&gt;&lt;/p&gt;
+        &lt;p&gt;Installing Datasette Agent always pulls in the &lt;code&gt;datasette-llm&lt;/code&gt; dependency, which itself pulls in &lt;a href=&quot;https://llm.datasette.io/&quot;&gt;LLM&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;datasette-llm&lt;/code&gt; now adds a &lt;code&gt;datasette llm&lt;/code&gt; sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;datasette llm keys set openai
+# Paste key here
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or &lt;code&gt;uv tool install datasette&lt;/code&gt; followed by the plugin then LLM would not be on your &lt;code&gt;$PATH&lt;/code&gt;.&lt;/p&gt;
+    
+    
+        &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/llm&quot;&gt;llm&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/datasette&quot;&gt;datasette&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/generative-ai&quot;&gt;generative-ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/datasette-agent&quot;&gt;datasette-agent&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/llms&quot;&gt;llms&lt;/a&gt;&lt;/p&gt;</description>
+      <guid>https://simonwillison.net/2026/Dec/5/datasette-llm/</guid>
+      <pubDate>2026-12-05T23:12:52+00:00</pubDate>
+    </item>
     <item>
       <title>Quoting Joint statement from OpenAI and Anthropic</title>
       <link>https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</link>
@@ -894,39 +927,6 @@ Finally, an official emulator from AWS to run tests against a local clone of the
     &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/amazon&quot;&gt;amazon&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/amazon-web-services&quot;&gt;amazon-web-services&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/testing&quot;&gt;testing&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/werner-vogels&quot;&gt;werner-vogels&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/rust&quot;&gt;rust&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/docker&quot;&gt;docker&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/generative-ai&quot;&gt;generative-ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/llms&quot;&gt;llms&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/agentic-engineering&quot;&gt;agentic-engineering&lt;/a&gt;&lt;/p&gt;</description>
       <guid>https://simonwillison.net/2026/Nov/11/aws-emulator/</guid>
       <pubDate>2026-11-11T21:18:30+00:00</pubDate>
-    </item>
-    <item>
-      <title>Browse tools.simonwillison.net by tag</title>
-      <link>https://simonwillison.net/2026/Nov/11/tools-tags/</link>
-      <description>&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://tools.simonwillison.net/#tags&quot;&gt;Browse tools.simonwillison.net by tag&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-I've been wanting a better way to browse my &lt;a href=&quot;&quot;&gt;collection of vibe-coded tools&lt;/a&gt; (244 and counting) for a while. I had a few Fable 5.2 credits left over before my weekly reset so I set it to work using &lt;a href=&quot;https://github.com/tree-sitter/py-tree-sitter&quot;&gt;tree-sitter&lt;/a&gt; to analyze the code for JavaScript APIs, libraries, and web API hosts used by each tool.&lt;/p&gt;
-&lt;p&gt;The homepage now features tag clouds for browsing by each of those categories of tag:&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://tools.simonwillison.net/#tags&quot;&gt;&lt;img alt=&quot;Screenshot of two tag cloud sections where tags are sized by count. Browse by JavaScript libraries - Libraries loaded from a CDN by two or more tools. Select a tag to list its tools. @google/generative-ai 3, @jsquash/avif 3, @jsquash/webp 4, Babel 2, Chart.js 2, Cropper.js 2, D3 2, DOMPurify 7, js-yaml 3, JSZip 3, Leaflet 4, markdown-it 4, Marked 12, pako 2, PDF.js 3, Pyodide 11, React 3, Tesseract.js 2, three.js 3. Browse by browser APIs - Web platform features used by each tool's own code. Select a tag to list its tools. &amp;lt;dialog&amp;gt; 5, AbortController 6, Blob URLs 38, BroadcastChannel 1, Built-in AI 1, Camera / microphone 9, Canvas 2D 44, Clipboard API 69, Compression Streams 3, createImageBitmap 2, crypto random values 4, DOMParser 8, Drag and drop 30, Dynamic import() 12, ES modules 92&quot; src=&quot;https://static.simonwillison.net/static/2026/tools-tag-cloud.webp&quot; /&gt;&lt;/a&gt;
-
-
-    &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/javascript&quot;&gt;javascript&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/tools&quot;&gt;tools&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/generative-ai&quot;&gt;generative-ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/llms&quot;&gt;llms&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/claude&quot;&gt;claude&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/vibe-coding&quot;&gt;vibe-coding&lt;/a&gt;&lt;/p&gt;</description>
-      <guid>https://simonwillison.net/2026/Nov/11/tools-tags/</guid>
-      <pubDate>2026-11-11T18:42:50+00:00</pubDate>
-    </item>
-    <item>
-      <title>Anthropic's IPO roadshow video</title>
-      <link>https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/</link>
-      <description>&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://ipo.anthropic.com/us/#roadshow-video&quot;&gt;Anthropic&amp;#x27;s IPO roadshow video&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-Anthropic kicked off their IPO roadshow yesterday, and their roadshow video has some previously unreleased information about how their business works.&lt;/p&gt;
-&lt;p&gt;The section on &quot;Approach to compute&quot; with co-founder Tom Brown is particularly interesting, describing how Anthropic train and serve Claude across AWS Trainium, Google TPUs, NVIDIA GPUs, and AMD GPUs.&lt;/p&gt;
-&lt;p&gt;I'm not sure why there's no official video transcript, but here's &lt;a href=&quot;https://gist.github.com/simonw/9806757fe8acec6221cb0a5cce4d720d&quot;&gt;one that I extracted&lt;/a&gt; using MacWhisper. Highlights below:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;We train and serve Claude now across all four major chip families. That's only possible because early on we made an unconventional bet on a multi-chip strategy. At the time, many people thought that running AI models on different chips wasn't worth the effort. Each chip needs its own tailored software stack and inference stack, which is expensive and difficult to build. We've now been doing it for years, and we've gotten incredibly good at it. [...]&lt;/p&gt;
-&lt;p&gt;As an example, this year, we started working with AMD GPUs for the first time. In the past, bringing on a new chip platform took dozens of engineers months of work &lt;strong&gt;This time, we had Mythos try it out. It got Claude running on AMD in just three days, with basically no human intervention&lt;/strong&gt;. Claude ported or wrote almost 100% of the kernels. [...]&lt;/p&gt;
-&lt;p&gt;The second driver of our compute advantage is our rate of discovery of compute multipliers. We focus on total effective compute, which is the multiplicative product of physical capacity times the compute multipliers that we discover. Each one we discover makes our pool of total effective compute bigger. For example, say you need 100 units of compute to train a model of a certain intelligence. A 4x compute multiplier means you can use 25 units of compute to train the exact same model. Or you can use those hundred physical units to train an even more intelligent model that would have previously required 400 units.&lt;/p&gt;
-&lt;p&gt;Compute multipliers create a competitive advantage for us that's hard to replicate. They build on each other. Each new multiplier we discover has a positive effect on the multipliers before it. They stack. &lt;strong&gt;We believe that this can accelerate even further as we approach recursive self-improvement. Claude will be able to discover compute multipliers entirely by itself&lt;/strong&gt;, allowing the number of compute multipliers to grow faster and faster.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;We got a hint at Anthropic's multi-chip strategy last September in their &lt;a href=&quot;https://www.anthropic.com/research/a-postmortem-of-three-recent-issues&quot;&gt;postmortem of three recent issues&lt;/a&gt;, where they described bugs that affected just their TPU deployments.
-
-
-    &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/generative-ai&quot;&gt;generative-ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/llms&quot;&gt;llms&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/anthropic&quot;&gt;anthropic&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/gpus&quot;&gt;gpus&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/claude-mythos-fable&quot;&gt;claude-mythos-fable&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/recursive-self-improvement&quot;&gt;recursive-self-improvement&lt;/a&gt;&lt;/p&gt;</description>
-      <guid>https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/</guid>
-      <pubDate>2026-11-11T15:11:59+00:00</pubDate>
     </item>
     <item>
       <title>Gemini 4 Carbon ⚡, Claude Sheets 📊, Antigravity Swarm 🤖</title>
