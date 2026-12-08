@@ -3,11 +3,63 @@
     <title>AI Combined Feed</title>
     <link>https://github.com</link>
     <description>Combined feed: AI Combined Feed</description>
-    <lastBuildDate>Sun, 06 Dec 2026 19:26:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:39:30 +0000</lastBuildDate>
     <item>
-      <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</title>
+      <title>A web app for running live transcription through Cohere Transcribe 2</title>
+      <link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
+      <description>&lt;p&gt;Cohere &lt;a href=&quot;https://cohere.com/blog/transcribe-2&quot;&gt;released their new Transcribe 2 family&lt;/a&gt; of speech-to-text models this morning - two models, one full-sized and one &quot;nano&quot; variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.&lt;/p&gt;
+&lt;p&gt;The new models score well on &lt;a href=&quot;https://huggingface.co/spaces/hf-audio/open_asr_leaderboard&quot;&gt;the Hugging Face OpenASR leaderboard&lt;/a&gt;. The &lt;a href=&quot;https://huggingface.co/CohereLabs/cohere-transcribe-2.0/tree/main&quot;&gt;full model&lt;/a&gt; is 4.32GB while &lt;a href=&quot;https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/tree/main&quot;&gt;the Nano model&lt;/a&gt; is just 933MB. Cohere are running &lt;a href=&quot;https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0&quot;&gt;a live demo here&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;I read about the new models on my phone this morning, and since I have &lt;a href=&quot;https://code.claude.com/docs/en/remote-control&quot;&gt;Claude Code Remote Control&lt;/a&gt; configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it.&lt;/p&gt;
+
+&lt;p&gt;After some iteration - almost all of it through my phone, previewing the app via  &lt;a href=&quot;https://tailscale.com&quot;&gt;Tailscale&lt;/a&gt; - I had something that worked really well.&lt;/p&gt;
+
+&lt;p&gt;The code is at &lt;a href=&quot;https://github.com/simonw/cohere-transcribe-ui&quot;&gt;simonw/cohere-transcribe-ui&lt;/a&gt;. The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once).&lt;/p&gt;
+
+&lt;p&gt;&lt;img alt=&quot;Screenshot of a web app interface for audio transcription. Heading: &amp;quot;Cohere Transcribe 2&amp;quot;. Subheading: &amp;quot;Cohere Transcribe 2 · running locally on mps&amp;quot;. A dashed-border drop zone reads &amp;quot;Drop an audio or video file here&amp;quot; with three buttons: &amp;quot;Choose file&amp;quot;, &amp;quot;Record from microphone&amp;quot;, &amp;quot;Live transcription&amp;quot;. Below are controls: &amp;quot;Model&amp;quot; dropdown set to &amp;quot;Nano (450M)&amp;quot;, &amp;quot;Language&amp;quot; dropdown set to &amp;quot;Auto-detect&amp;quot;, &amp;quot;Mode&amp;quot; dropdown set to &amp;quot;Verbatim (keep fillers)&amp;quot;, a checked checkbox labeled &amp;quot;Word timestamps&amp;quot;, a blue &amp;quot;Transcribe&amp;quot; button, and a greyed-out &amp;quot;Compare models&amp;quot; button.&quot; src=&quot;https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp&quot; /&gt;&lt;/p&gt;
+
+&lt;p&gt;The best feature is the &lt;strong&gt;live transcription&lt;/strong&gt; mode, which displays results directly as you talk.&lt;/p&gt;
+
+&lt;p&gt;Live transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds.&lt;/p&gt;
+&lt;p&gt;Here's &lt;a href=&quot;https://www.youtube.com/watch?v=Zru_YHvgCFM&quot;&gt;a video demo&lt;/a&gt; showing that in action. The UI occasionally has to replace a word - &quot;ocean&quot; becoming &quot;oceonography&quot; for example - when the extended audio clip reveals that the original guess was incorrect.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+    
+        &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/projects&quot;&gt;projects&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/youtube&quot;&gt;youtube&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/generative-ai&quot;&gt;generative-ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/llms&quot;&gt;llms&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/cohere&quot;&gt;cohere&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/vibe-coding&quot;&gt;vibe-coding&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/claude-code&quot;&gt;claude-code&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/speech-to-text&quot;&gt;speech-to-text&lt;/a&gt;&lt;/p&gt;</description>
+      <guid>https://simonwillison.net/2026/Dec/7/transcribe-2/</guid>
+      <pubDate>2026-12-07T21:46:56+00:00</pubDate>
+    </item>
+    <item>
+      <title>LLM UI Smells &amp; How to Avoid Them</title>
+      <link>https://simonwillison.net/2026/Dec/7/llm-ui-smells/</link>
+      <description>&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb&quot;&gt;LLM UI Smells &amp;amp; How to Avoid Them&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+Everyone is familiar with the tells of LLM-generated text - &quot;worth naming&quot;, &quot;No X, no Y&quot;, &quot;that's why X mattered&quot;, &lt;a href=&quot;https://tools.simonwillison.net/llm-cliche-highlighter&quot;&gt;etc&lt;/a&gt;. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.&lt;/p&gt;
+&lt;p&gt;Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in &lt;a href=&quot;https://tools.simonwillison.net/&quot;&gt;my own experiments&lt;/a&gt;:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Monospace &quot;Eyebrows&quot; &amp;amp; Tactical Furniture&lt;/strong&gt; - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Context Leakage in Copy &amp;amp; Headers&lt;/strong&gt; where the model can't resist adding &quot;All files processed locally in your browser&quot; to any tool that uses &lt;code&gt;&amp;lt;input tye=&quot;file&quot;&amp;gt;&lt;/code&gt; without uploading to a server.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&quot;Fingernail&quot; Cards &amp;amp; Card Inception&lt;/strong&gt; - Claude loves those cards with a colored curved border on the top!&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Performative Marketing Copy&lt;/strong&gt;, which Taylor describes as &quot;Every screen reads like an insecure startup landing page&quot;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The Gist &lt;a href=&quot;https://news.ycombinator.com/item?id=50783703#50785494&quot;&gt;is designed&lt;/a&gt; to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out.
+
+    &lt;p&gt;&lt;small&gt;&lt;/small&gt;Via &lt;a href=&quot;https://news.ycombinator.com/item?id=50783703&quot;&gt;Hacker News&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+
+
+    &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/generative-ai&quot;&gt;generative-ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/llms&quot;&gt;llms&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/claude&quot;&gt;claude&lt;/a&gt;&lt;/p&gt;</description>
+      <guid>https://simonwillison.net/2026/Dec/7/llm-ui-smells/</guid>
+      <pubDate>2026-12-07T05:33:18+00:00</pubDate>
+    </item>
+    <item>
+      <title>Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻</title>
+      <link>https://tldr.tech/ai/2026-12-07</link>
+      <description/>
+      <guid>https://tldr.tech/ai/2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</title>
       <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
-      <description>&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=K3cf-0cBg9A&quot;&gt;Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+      <description>&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=K3cf-0cBg9A&quot;&gt;Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 A video introduction to &lt;a href=&quot;https://agent.datasette.io/&quot;&gt;Datasette Agent&lt;/a&gt;, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.&lt;/p&gt;
 &lt;p&gt;This demo also shows Datasette Agent's integration with &lt;a href=&quot;https://charts.datasette.io/&quot;&gt;Datasette Charts&lt;/a&gt;, including asking the agent to add annotations to a chart to explain a gap in the visualized data.&lt;/p&gt;
 &lt;p&gt;I recorded the video using the &lt;a href=&quot;https://agent.datasette.io/&quot;&gt;agent.datasette.io&lt;/a&gt; preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.&lt;/p&gt;
@@ -876,59 +928,6 @@ uvx --with datasette-agent datasette \
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Gemini Decisions API</title>
-      <link>https://simonwillison.net/2026/Nov/11/gemini-decisions-api/</link>
-      <description>&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/&quot;&gt;Gemini Decisions API&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-Google join &lt;a href=&quot;https://simonwillison.net/2026/Sep/21/jev/&quot;&gt;Jev&lt;/a&gt; and &lt;a href=&quot;https://simonwillison.net/2026/Oct/6/llm-openai-decisions/&quot;&gt;OpenAI&lt;/a&gt; in the decision model category with &quot;Gemini Decision 1&quot;. This new model API is almost identical to Jev: it supports the same three types of questions (yes/no, choice, and rubric-scoring) and even reuses Jev's term &quot;Noul&quot; for a yes/no question.&lt;/p&gt;
-&lt;p&gt;It's priced the same as the GPT-6 Luna decision model: 10 cents per million input tokens, and output is free. Jev remains the cheapest of the three, at 4.2 cents per million.&lt;/p&gt;
-&lt;p&gt;Jev is text (and JSON) only. OpenAI can handle text and images. Gemini Decision 1 is fully multi-model: it covers text, images, audio, video, and PDFs.&lt;/p&gt;
-&lt;p&gt;I tested it against video by passing these questions to it along with my &lt;a href=&quot;https://simonwillison.net/2026/Nov/10/yonkers-rises/&quot;&gt;Yonkers stomping robot&lt;/a&gt; video file:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;dragon: Does this video have a dragon in it?
-robot: Does this video have a robot in it?
-france: Is this video set in France?
-usa: Is this video set in the USA?
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Jev and OpenAI both return 1.0 or 0.0 for yes/no questions, but Gemini insists on being a little less confident than that:&lt;/p&gt;
-&lt;div class=&quot;highlight highlight-source-json&quot;&gt;&lt;pre&gt;{
-  &lt;span class=&quot;pl-ent&quot;&gt;&quot;dragon&quot;&lt;/span&gt;: {
-    &lt;span class=&quot;pl-ent&quot;&gt;&quot;type&quot;&lt;/span&gt;: &lt;span class=&quot;pl-s&quot;&gt;&lt;span class=&quot;pl-pds&quot;&gt;&quot;&lt;/span&gt;yes_no&lt;span class=&quot;pl-pds&quot;&gt;&quot;&lt;/span&gt;&lt;/span&gt;,
-    &lt;span class=&quot;pl-ent&quot;&gt;&quot;probability&quot;&lt;/span&gt;: &lt;span class=&quot;pl-c1&quot;&gt;0.04976021841520312&lt;/span&gt;
-  },
-  &lt;span class=&quot;pl-ent&quot;&gt;&quot;robot&quot;&lt;/span&gt;: {
-    &lt;span class=&quot;pl-ent&quot;&gt;&quot;type&quot;&lt;/span&gt;: &lt;span class=&quot;pl-s&quot;&gt;&lt;span class=&quot;pl-pds&quot;&gt;&quot;&lt;/span&gt;yes_no&lt;span class=&quot;pl-pds&quot;&gt;&quot;&lt;/span&gt;&lt;/span&gt;,
-    &lt;span class=&quot;pl-ent&quot;&gt;&quot;probability&quot;&lt;/span&gt;: &lt;span class=&quot;pl-c1&quot;&gt;0.9234055387792485&lt;/span&gt;
-  },
-  &lt;span class=&quot;pl-ent&quot;&gt;&quot;france&quot;&lt;/span&gt;: {
-    &lt;span class=&quot;pl-ent&quot;&gt;&quot;type&quot;&lt;/span&gt;: &lt;span class=&quot;pl-s&quot;&gt;&lt;span class=&quot;pl-pds&quot;&gt;&quot;&lt;/span&gt;yes_no&lt;span class=&quot;pl-pds&quot;&gt;&quot;&lt;/span&gt;&lt;/span&gt;,
-    &lt;span class=&quot;pl-ent&quot;&gt;&quot;probability&quot;&lt;/span&gt;: &lt;span class=&quot;pl-c1&quot;&gt;0.08329171353166241&lt;/span&gt;
-  },
-  &lt;span class=&quot;pl-ent&quot;&gt;&quot;usa&quot;&lt;/span&gt;: {
-    &lt;span class=&quot;pl-ent&quot;&gt;&quot;type&quot;&lt;/span&gt;: &lt;span class=&quot;pl-s&quot;&gt;&lt;span class=&quot;pl-pds&quot;&gt;&quot;&lt;/span&gt;yes_no&lt;span class=&quot;pl-pds&quot;&gt;&quot;&lt;/span&gt;&lt;/span&gt;,
-    &lt;span class=&quot;pl-ent&quot;&gt;&quot;probability&quot;&lt;/span&gt;: &lt;span class=&quot;pl-c1&quot;&gt;0.9230459995157706&lt;/span&gt;
-  }
-}&lt;/pre&gt;&lt;/div&gt;
-
-    &lt;p&gt;&lt;small&gt;&lt;/small&gt;Via &lt;a href=&quot;https://news.ycombinator.com/item?id=50456791&quot;&gt;Hacker News&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-
-
-    &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/generative-ai&quot;&gt;generative-ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/gemini&quot;&gt;gemini&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/llm-release&quot;&gt;llm-release&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/jev&quot;&gt;jev&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/decision-models&quot;&gt;decision-models&lt;/a&gt;&lt;/p&gt;</description>
-      <guid>https://simonwillison.net/2026/Nov/11/gemini-decisions-api/</guid>
-      <pubDate>2026-11-11T22:03:25+00:00</pubDate>
-    </item>
-    <item>
-      <title>aws-emulator</title>
-      <link>https://simonwillison.net/2026/Nov/11/aws-emulator/</link>
-      <description>&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://github.com/aws/aws-emulator&quot;&gt;aws-emulator&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-Finally, an official emulator from AWS to run tests against a local clone of their many different services without having to provision a paid API key to do so.&lt;/p&gt;
-&lt;p&gt;It's written in Rust by a huge swarm of agents - 29,684 commits in the first three weeks of the project. Swaminathan (Swami) Sivasubramanian wrote about &lt;a href=&quot;https://www.allthingsdistributed.com/2026/11/aws-emulator-and-the-engineers-job-when-agents-write-the-code.html&quot;&gt;how it came to be&lt;/a&gt; in a guest post on Werner Vogels' blog.&lt;/p&gt;
-&lt;p&gt;It currently requires Docker to run on macOS or Windows. I'm hoping they fix that in the future - it would be great if you could download a single binary and use that as part of a standard test suite in other languages and on other platforms.
-
-
-    &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/amazon&quot;&gt;amazon&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/amazon-web-services&quot;&gt;amazon-web-services&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/testing&quot;&gt;testing&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/werner-vogels&quot;&gt;werner-vogels&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/rust&quot;&gt;rust&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/docker&quot;&gt;docker&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/generative-ai&quot;&gt;generative-ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/llms&quot;&gt;llms&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/agentic-engineering&quot;&gt;agentic-engineering&lt;/a&gt;&lt;/p&gt;</description>
-      <guid>https://simonwillison.net/2026/Nov/11/aws-emulator/</guid>
-      <pubDate>2026-11-11T21:18:30+00:00</pubDate>
-    </item>
-    <item>
       <title>Gemini 4 Carbon ⚡, Claude Sheets 📊, Antigravity Swarm 🤖</title>
       <link>https://tldr.tech/ai/2026-11-11</link>
       <description/>
@@ -955,13 +954,6 @@ Finally, an official emulator from AWS to run tests against a local clone of the
       <description>Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.</description>
       <guid>https://www.anthropic.com/claude-fable-and-mythos-5-2</guid>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI R&amp;D accelerates 📈, OpenAI at $1.25T 💰, GitHub’s multiplayer harness 🤖</title>
-      <link>https://tldr.tech/ai/2026-11-09</link>
-      <description/>
-      <guid>https://tldr.tech/ai/2026-11-09</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Gemini 4 Carbon Heads Toward Wider Availability, What Anthropic's IPO Means for Developers, Genie 4 Combines with Gemini to Train Robots</title>
