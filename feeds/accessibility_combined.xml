@@ -3,13 +3,76 @@
     <title>Accessibility Combined Feed</title>
     <link>https://github.com</link>
     <description>Combined feed: Accessibility Combined Feed</description>
-    <lastBuildDate>Tue, 08 Dec 2026 00:39:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:31:15 +0000</lastBuildDate>
     <item>
-      <title>The Assumptions We Build Into Design</title>
-      <link>https://zohreabbasi.medium.com/the-assumptions-we-build-into-design-e9da927ae765?source=rss------accessibility-5</link>
-      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://zohreabbasi.medium.com/the-assumptions-we-build-into-design-e9da927ae765?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/1536/1*bFN94S-QVHIeXCwUZO_ZsQ.png&quot; width=&quot;1536&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;How reasonable product decisions can make some people&amp;#x2019;s needs harder to see.&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://zohreabbasi.medium.com/the-assumptions-we-build-into-design-e9da927ae765?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid>https://medium.com/p/e9da927ae765</guid>
-      <pubDate>Tue, 08 Dec 2026 00:11:29 GMT</pubDate>
+      <title>How to Write Pinterest Alt Text (With 8 Examples and a Simple Template)</title>
+      <link>https://medium.com/@amazonaffiliatemarketingtips/how-to-write-pinterest-alt-text-with-8-examples-and-a-simple-template-0dc0ce6f82d8?source=rss------accessibility-5</link>
+      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/@amazonaffiliatemarketingtips/how-to-write-pinterest-alt-text-with-8-examples-and-a-simple-template-0dc0ce6f82d8?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/1672/1*XZbNBb-3SqFH0X8C-cK-Ig.png&quot; width=&quot;1672&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;Alt text makes your pins accessible to people who can&amp;#x2019;t see them, and gives Pinterest a clearer description of your image. Here&amp;#x2019;s how to&amp;#x2026;&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@amazonaffiliatemarketingtips/how-to-write-pinterest-alt-text-with-8-examples-and-a-simple-template-0dc0ce6f82d8?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid>https://medium.com/p/0dc0ce6f82d8</guid>
+      <pubDate>Tue, 08 Dec 2026 21:44:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>A white cane cannot see a hanging sign</title>
+      <link>https://medium.com/@suleymankasikci/a-white-cane-cannot-see-a-hanging-sign-8c4277456224?source=rss------accessibility-5</link>
+      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;Beamfy is an AI vision assistant for blind and low-vision people. It reads text, describes what is around you and talks you through a walk&amp;#x2026;&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@suleymankasikci/a-white-cane-cannot-see-a-hanging-sign-8c4277456224?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid>https://medium.com/p/8c4277456224</guid>
+      <pubDate>Tue, 08 Dec 2026 20:13:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tooltip UX: When to Use Tooltips, Info Icons and Popovers</title>
+      <link>https://medium.com/illumination/tooltip-ux-when-to-use-tooltips-info-icons-and-popovers-bed75a92aaeb?source=rss------accessibility-5</link>
+      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/illumination/tooltip-ux-when-to-use-tooltips-info-icons-and-popovers-bed75a92aaeb?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/600/1*R1IBid45FJaeqU-CknAUAQ.png&quot; width=&quot;600&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;What NN/g says about tooltips and the &amp;#x201c;i&amp;#x201d; icon, what WCAG 1.4.13 requires (dismissible, hoverable, persistent), and 7 rules for help text&amp;#x2026;&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/illumination/tooltip-ux-when-to-use-tooltips-info-icons-and-popovers-bed75a92aaeb?source=rss------accessibility-5&quot;&gt;Continue reading on ILLUMINATION »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid>https://medium.com/p/bed75a92aaeb</guid>
+      <pubDate>Tue, 08 Dec 2026 17:30:58 GMT</pubDate>
+    </item>
+    <item>
+      <title>Stop Maintaining Text-Background Color Pairs — Use contrast-color()</title>
+      <link>https://medium.com/@tangweikun123/stop-maintaining-text-background-color-pairs-use-contrast-color-e46952859d6d?source=rss------accessibility-5</link>
+      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;The contrast-color() CSS function takes a color and returns black or white, whichever contrasts more. As of 8 December 2026 this is&amp;#x2026;&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@tangweikun123/stop-maintaining-text-background-color-pairs-use-contrast-color-e46952859d6d?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid>https://medium.com/p/e46952859d6d</guid>
+      <pubDate>Tue, 08 Dec 2026 15:27:26 GMT</pubDate>
+    </item>
+    <item>
+      <title>Turning UX Observations into Actionable Priorities: A UX Audit of HeyoPhone</title>
+      <link>https://medium.com/@sumitmaredia/turning-ux-observations-into-actionable-priorities-a-ux-audit-of-heyophone-629695b82a13?source=rss------accessibility-5</link>
+      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/@sumitmaredia/turning-ux-observations-into-actionable-priorities-a-ux-audit-of-heyophone-629695b82a13?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/1774/1*9aDpBvlZsYsbPjJp8HiUKQ.png&quot; width=&quot;1774&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;How I evaluated WhatsApp Business experiences, mapped user journeys, used AI as a secondary reviewer, and prioritised usability issues&amp;#x2026;&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@sumitmaredia/turning-ux-observations-into-actionable-priorities-a-ux-audit-of-heyophone-629695b82a13?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid>https://medium.com/p/629695b82a13</guid>
+      <pubDate>Tue, 08 Dec 2026 14:59:19 GMT</pubDate>
+    </item>
+    <item>
+      <title>A UI-Enhanced Vision for the Hospital Patient Experience — From a Current Hospital Patient</title>
+      <link>https://medium.com/@johnweidner_88415/a-ui-enhanced-vision-for-the-hospital-patient-experience-from-a-current-hospital-patient-779b072aad33?source=rss------accessibility-5</link>
+      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/@johnweidner_88415/a-ui-enhanced-vision-for-the-hospital-patient-experience-from-a-current-hospital-patient-779b072aad33?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/2600/1*aAYkWvkpDjW-z48DHjEzIg.jpeg&quot; width=&quot;2736&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;Part of an ongoing series on artificial intelligence, software design, and recovering from cancer &amp;#x2014; written from a hospital bed.&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@johnweidner_88415/a-ui-enhanced-vision-for-the-hospital-patient-experience-from-a-current-hospital-patient-779b072aad33?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid>https://medium.com/p/779b072aad33</guid>
+      <pubDate>Tue, 08 Dec 2026 14:44:21 GMT</pubDate>
+    </item>
+    <item>
+      <title>Stop Toggling Play Classes From JavaScript — Media Pseudo-Classes Became Newly Available on 19…</title>
+      <link>https://medium.com/@tangweikun123/stop-toggling-play-classes-from-javascript-media-pseudo-classes-became-newly-available-on-19-f81f6015176e?source=rss------accessibility-5</link>
+      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;On 19 November 2026, the official Baseline record for media element pseudo-classes flipped to Newly available. The web-features explorer&amp;#x2026;&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@tangweikun123/stop-toggling-play-classes-from-javascript-media-pseudo-classes-became-newly-available-on-19-f81f6015176e?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid>https://medium.com/p/f81f6015176e</guid>
+      <pubDate>Tue, 08 Dec 2026 13:50:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to Use Android Accessibility Settings: A Simple Guide</title>
+      <link>https://medium.com/@muhammadishaq2779/how-to-use-android-accessibility-settings-a-simple-guide-dc9d88163803?source=rss------accessibility-5</link>
+      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;Phone guide&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@muhammadishaq2779/how-to-use-android-accessibility-settings-a-simple-guide-dc9d88163803?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid>https://medium.com/p/dc9d88163803</guid>
+      <pubDate>Tue, 08 Dec 2026 12:17:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>Building Accessible AI Chatbots: Why Intelligent Responses Are Not Enough</title>
+      <link>https://medium.com/@Mobiloitte/building-accessible-ai-chatbots-why-intelligent-responses-are-not-enough-20a1656128f9?source=rss------accessibility-5</link>
+      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/@Mobiloitte/building-accessible-ai-chatbots-why-intelligent-responses-are-not-enough-20a1656128f9?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/1600/1*1eLy-z4FVflf5__XY2_aaQ.jpeg&quot; width=&quot;1600&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;Design conversational AI experiences that work for more users across web and mobile.&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@Mobiloitte/building-accessible-ai-chatbots-why-intelligent-responses-are-not-enough-20a1656128f9?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid>https://medium.com/p/20a1656128f9</guid>
+      <pubDate>Tue, 08 Dec 2026 10:40:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>Where Did Page Eighty Go?</title>
+      <link>https://medium.com/@ace444news/where-did-page-eighty-go-b3fdc02c36ae?source=rss------accessibility-5</link>
+      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/@ace444news/where-did-page-eighty-go-b3fdc02c36ae?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/1600/1*-Yi8o9XL_OA69K69qO8E1g.png&quot; width=&quot;1600&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;8 December 2026 &amp;#xb7; Michael Max &amp;#xb7; ACE444 &amp;#xb7; Review draft&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@ace444news/where-did-page-eighty-go-b3fdc02c36ae?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid>https://medium.com/p/b3fdc02c36ae</guid>
+      <pubDate>Tue, 08 Dec 2026 09:15:24 GMT</pubDate>
     </item>
     <item>
       <title>AudioEye’s Token-Burning Disability Tax Proposal</title>
@@ -19,74 +82,11 @@
       <pubDate>Mon, 07 Dec 2026 19:20:06 +0000</pubDate>
     </item>
     <item>
-      <title>CareSign: Booking Care Without a Phone Call — UX Case Study</title>
-      <link>https://medium.com/tylerdi/caresign-booking-care-without-a-phone-call-ux-case-study-cd7518015844?source=rss------accessibility-5</link>
-      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/tylerdi/caresign-booking-care-without-a-phone-call-ux-case-study-cd7518015844?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/1600/1*tMrAoeuGkIM8rt6E-jmxgQ.png&quot; width=&quot;1600&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;Imagine needing a doctor. You call the clinic, wait on hold, and then call again to make sure an interpreter will be there. For a Deaf&amp;#x2026;&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/tylerdi/caresign-booking-care-without-a-phone-call-ux-case-study-cd7518015844?source=rss------accessibility-5&quot;&gt;Continue reading on TylerD&amp;amp;I »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid>https://medium.com/p/cd7518015844</guid>
-      <pubDate>Mon, 07 Dec 2026 17:34:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>I built a tool that finds Flutter widgets a screen reader can’t name</title>
-      <link>https://medium.com/@mahamadaliyevbotirjon184/i-built-a-tool-that-finds-flutter-widgets-a-screen-reader-cant-name-5d1fb6368722?source=rss------accessibility-5</link>
-      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;Open TalkBack or VoiceOver on a typical Flutter app and swipe through it. You will hear &amp;#x201c;button&amp;#x201d;, &amp;#x201c;button&amp;#x201d;, &amp;#x201c;button&amp;#x201d;. Nothing tells you&amp;#x2026;&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@mahamadaliyevbotirjon184/i-built-a-tool-that-finds-flutter-widgets-a-screen-reader-cant-name-5d1fb6368722?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid>https://medium.com/p/5d1fb6368722</guid>
-      <pubDate>Mon, 07 Dec 2026 14:50:06 GMT</pubDate>
-    </item>
-    <item>
-      <title>You’re Not Disabled. Not Yet.</title>
-      <link>https://medium.com/tech-and-me/youre-not-disabled-not-yet-782bfb340752?source=rss------accessibility-5</link>
-      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/tech-and-me/youre-not-disabled-not-yet-782bfb340752?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/1672/1*8ljuc1JdPI0U_Ogt9PRY_A.jpeg&quot; width=&quot;1672&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;Disability imposes enough limitations without society creating more of them&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/tech-and-me/youre-not-disabled-not-yet-782bfb340752?source=rss------accessibility-5&quot;&gt;Continue reading on Tech and Me, Loving It or Hating It »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid>https://medium.com/p/782bfb340752</guid>
-      <pubDate>Mon, 07 Dec 2026 14:17:20 GMT</pubDate>
-    </item>
-    <item>
-      <title>Disability Rights: We Still Have a Long Way to Go</title>
-      <link>https://medium.com/tech-and-me/disability-rights-we-still-have-a-long-way-to-go-32bbf9617157?source=rss------accessibility-5</link>
-      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/tech-and-me/disability-rights-we-still-have-a-long-way-to-go-32bbf9617157?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/1672/1*8ljuc1JdPI0U_Ogt9PRY_A.jpeg&quot; width=&quot;1672&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;More than half a century after the Rehabilitation Act of 1973, we still impose unnecessary barriers on people with disabilities&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/tech-and-me/disability-rights-we-still-have-a-long-way-to-go-32bbf9617157?source=rss------accessibility-5&quot;&gt;Continue reading on Tech and Me, Loving It or Hating It »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid>https://medium.com/p/32bbf9617157</guid>
-      <pubDate>Mon, 07 Dec 2026 14:15:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>Building a student mental-health app responsibly</title>
-      <link>https://medium.com/@prakarshgoel1575/building-a-student-mental-health-app-responsibly-cac273193d06?source=rss------accessibility-5</link>
-      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;What our capstone team decided the AI should never do, and why.&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@prakarshgoel1575/building-a-student-mental-health-app-responsibly-cac273193d06?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid>https://medium.com/p/cac273193d06</guid>
-      <pubDate>Mon, 07 Dec 2026 13:31:01 GMT</pubDate>
-    </item>
-    <item>
       <title>W3C Newsletter - November 2026</title>
       <link>https://www.w3.org/blog/2026/w3c-newsletter-november-2026/</link>
       <description>W3C President and Interim CEO Dominique Hazaël-Massieux shares timely and notable highlights and information selected from the busy and prolific work last month at W3C such as TPAC 2026, AI @ W3C, identity and credentials, accessibility work and Technical Architecture Group (TAG) elections, among other topics.</description>
       <guid>https://www.w3.org/blog/2026/w3c-newsletter-november-2026/</guid>
       <pubDate>Mon, 07 Dec 2026 13:29:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>بهترین وسایل کمک بینایی برای مطالعه و انجام کارهای روزمره</title>
-      <link>https://medium.com/@ayatollahioptometrysocial/%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%88%D8%B3%D8%A7%DB%8C%D9%84-%DA%A9%D9%85%DA%A9-%D8%A8%DB%8C%D9%86%D8%A7%DB%8C%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B7%D8%A7%D9%84%D8%B9%D9%87-%D9%88-%D8%A7%D9%86%D8%AC%D8%A7%D9%85-%DA%A9%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%B1%D9%88%D8%B2%D9%85%D8%B1%D9%87-0b9501778255?source=rss------accessibility-5</link>
-      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/@ayatollahioptometrysocial/%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%88%D8%B3%D8%A7%DB%8C%D9%84-%DA%A9%D9%85%DA%A9-%D8%A8%DB%8C%D9%86%D8%A7%DB%8C%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B7%D8%A7%D9%84%D8%B9%D9%87-%D9%88-%D8%A7%D9%86%D8%AC%D8%A7%D9%85-%DA%A9%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%B1%D9%88%D8%B2%D9%85%D8%B1%D9%87-0b9501778255?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/750/1*VHjQbVxonv81t3gVuDzIKg.jpeg&quot; width=&quot;750&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;&amp;#x628;&amp;#x631;&amp;#x627;&amp;#x6cc; &amp;#x627;&amp;#x641;&amp;#x631;&amp;#x627;&amp;#x62f;&amp;#x6cc; &amp;#x6a9;&amp;#x647; &amp;#x628;&amp;#x627; &amp;#x645;&amp;#x62d;&amp;#x62f;&amp;#x648;&amp;#x62f;&amp;#x6cc;&amp;#x62a; &amp;#x628;&amp;#x6cc;&amp;#x646;&amp;#x627;&amp;#x6cc;&amp;#x6cc; &amp;#x645;&amp;#x648;&amp;#x627;&amp;#x62c;&amp;#x647; &amp;#x647;&amp;#x633;&amp;#x62a;&amp;#x646;&amp;#x62f;&amp;#x60c; &amp;#x627;&amp;#x646;&amp;#x62c;&amp;#x627;&amp;#x645; &amp;#x641;&amp;#x639;&amp;#x627;&amp;#x644;&amp;#x6cc;&amp;#x62a; &amp;#x647;&amp;#x627;&amp;#x6cc; &amp;#x633;&amp;#x627;&amp;#x62f;&amp;#x647; &amp;#x627;&amp;#x6cc; &amp;#x645;&amp;#x627;&amp;#x646;&amp;#x646;&amp;#x62f; &amp;#x62e;&amp;#x648;&amp;#x627;&amp;#x646;&amp;#x62f;&amp;#x646; &amp;#x6a9;&amp;#x62a;&amp;#x627;&amp;#x628;&amp;#x60c; &amp;#x645;&amp;#x634;&amp;#x627;&amp;#x647;&amp;#x62f;&amp;#x647; &amp;#x646;&amp;#x648;&amp;#x634;&amp;#x62a;&amp;#x647; &amp;#x647;&amp;#x627;&amp;#x6cc; &amp;#x6a9;&amp;#x648;&amp;#x686;&amp;#x6a9;&amp;#x60c; &amp;#x62a;&amp;#x634;&amp;#x62e;&amp;#x6cc;&amp;#x635; &amp;#x62a;&amp;#x627;&amp;#x628;&amp;#x644;&amp;#x648;&amp;#x647;&amp;#x627;&amp;#x6cc; &amp;#x62e;&amp;#x6cc;&amp;#x627;&amp;#x628;&amp;#x627;&amp;#x646; &amp;#x6cc;&amp;#x627;&amp;#x2026;&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@ayatollahioptometrysocial/%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%88%D8%B3%D8%A7%DB%8C%D9%84-%DA%A9%D9%85%DA%A9-%D8%A8%DB%8C%D9%86%D8%A7%DB%8C%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B7%D8%A7%D9%84%D8%B9%D9%87-%D9%88-%D8%A7%D9%86%D8%AC%D8%A7%D9%85-%DA%A9%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%B1%D9%88%D8%B2%D9%85%D8%B1%D9%87-0b9501778255?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid>https://medium.com/p/0b9501778255</guid>
-      <pubDate>Mon, 07 Dec 2026 13:09:37 GMT</pubDate>
-    </item>
-    <item>
-      <title>Education and government-job reservations for persons with disabilities: a plain-language guide</title>
-      <link>https://medium.com/@rahulaggarwal-adm/education-and-government-job-reservations-for-persons-with-disabilities-a-plain-language-guide-543f38207639?source=rss------accessibility-5</link>
-      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;By Rahul Aggarwal, Additional District Magistrate (ADM), North District, Revenue Department, GNCTD. Also serves as Dy. Director&amp;#x2026;&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@rahulaggarwal-adm/education-and-government-job-reservations-for-persons-with-disabilities-a-plain-language-guide-543f38207639?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid>https://medium.com/p/543f38207639</guid>
-      <pubDate>Mon, 07 Dec 2026 12:45:57 GMT</pubDate>
-    </item>
-    <item>
-      <title>Design the Approval Screen Before AI Takes Action</title>
-      <link>https://www.designsystemscollective.com/design-the-approval-screen-before-ai-takes-action-8c411268de8b?source=rss------accessibility-5</link>
-      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://www.designsystemscollective.com/design-the-approval-screen-before-ai-takes-action-8c411268de8b?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/1200/1*fDKhky7eJLRMH3An45H50g.jpeg&quot; width=&quot;1200&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;Give people enough detail to see what they are authorizing, especially when one click affects several records.&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://www.designsystemscollective.com/design-the-approval-screen-before-ai-takes-action-8c411268de8b?source=rss------accessibility-5&quot;&gt;Continue reading on Design Systems Collective »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid>https://medium.com/p/8c411268de8b</guid>
-      <pubDate>Mon, 07 Dec 2026 12:16:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>Woken, Not Woke: Britain’s Electricity Grid</title>
-      <link>https://medium.com/@dragonflameace007/woken-not-woke-britains-electricity-grid-528e6ff650fa?source=rss------accessibility-5</link>
-      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/@dragonflameace007/woken-not-woke-britains-electricity-grid-528e6ff650fa?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/1836/1*da1LL6fopVcCeJvoelkXDg.png&quot; width=&quot;1836&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;Understanding what we are paying for, why it matters and who feels the financial burden most.&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@dragonflameace007/woken-not-woke-britains-electricity-grid-528e6ff650fa?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid>https://medium.com/p/528e6ff650fa</guid>
-      <pubDate>Mon, 07 Dec 2026 11:41:05 GMT</pubDate>
     </item>
     <item>
       <title>W3C Workshop Report: AI and Society Mini Workshop</title>
