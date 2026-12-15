@@ -3,7 +3,14 @@
     <title>AI Combined Feed</title>
     <link>https://github.com</link>
     <description>Combined feed: AI Combined Feed</description>
-    <lastBuildDate>Mon, 14 Dec 2026 02:34:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 08:50:09 +0000</lastBuildDate>
+    <item>
+      <title>GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐</title>
+      <link>https://tldr.tech/ai/2026-12-14</link>
+      <description/>
+      <guid>https://tldr.tech/ai/2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>GPT-6.3 Astra is a beast at video creation and 3D modeling</title>
       <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</link>
@@ -1040,13 +1047,6 @@ Claire Vo runs &lt;a href=&quot;https://www.chatprd.ai&quot;&gt;ChatPRD&lt;/a&gt
       <description/>
       <guid>https://tldr.tech/ai/2026-11-17</guid>
       <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>ChatGPT Wallet 💳, Devin Apps 🛠️, always-on agents ⚡</title>
-      <link>https://tldr.tech/ai/2026-11-16</link>
-      <description/>
-      <guid>https://tldr.tech/ai/2026-11-16</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>GPT-6 Cyber Versus Linux, The Problem With LLM-Powered Search, LLMs Edit Model Weights, Agentic Doc Retrieval</title>
