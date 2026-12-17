@@ -3,76 +3,111 @@
     <title>Accessibility Combined Feed</title>
     <link>https://github.com</link>
     <description>Combined feed: Accessibility Combined Feed</description>
-    <lastBuildDate>Wed, 16 Dec 2026 20:23:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:16:36 +0000</lastBuildDate>
     <item>
-      <title>I built a café finder with one big button, for my mum</title>
-      <link>https://medium.com/@stuartpowell/i-built-a-caf%C3%A9-finder-with-one-big-button-for-my-mum-c661bd15fc80?source=rss------accessibility-5</link>
-      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;Phone maps are busy and the writing is tiny. So I made something simpler. It&amp;#x2019;s free, with no ads, for anyone in the UK.&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@stuartpowell/i-built-a-caf%C3%A9-finder-with-one-big-button-for-my-mum-c661bd15fc80?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid>https://medium.com/p/c661bd15fc80</guid>
-      <pubDate>Wed, 16 Dec 2026 15:28:10 GMT</pubDate>
+      <title>iPhone Assistive Access: How to Set It Up for Older Parents</title>
+      <link>https://medium.com/@27anamikadey/phone-assistive-access-how-to-set-it-up-for-older-parents-785c1c09108e?source=rss------accessibility-5</link>
+      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/@27anamikadey/phone-assistive-access-how-to-set-it-up-for-older-parents-785c1c09108e?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/970/1*QRU-2TchXu5LxbalDXWtMw.jpeg&quot; width=&quot;970&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;A simpler iPhone with bigger buttons and fewer things to get lost in, and what it can&amp;#x2019;t do&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@27anamikadey/phone-assistive-access-how-to-set-it-up-for-older-parents-785c1c09108e?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid>https://medium.com/p/785c1c09108e</guid>
+      <pubDate>Thu, 17 Dec 2026 15:00:01 GMT</pubDate>
     </item>
     <item>
-      <title>Stop Shipping Tiny Icon Buttons Side by Side — Meet WCAG Target Size</title>
-      <link>https://medium.com/@tangweikun123/stop-shipping-tiny-icon-buttons-side-by-side-meet-wcag-target-size-f9521f3b11f7?source=rss------accessibility-5</link>
-      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;WCAG 2.2 added a Level AA rule for how big pointer targets need to be, or how much space they need around them. It is 24 by 24 CSS pixels&amp;#x2026;&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@tangweikun123/stop-shipping-tiny-icon-buttons-side-by-side-meet-wcag-target-size-f9521f3b11f7?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid>https://medium.com/p/f9521f3b11f7</guid>
-      <pubDate>Wed, 16 Dec 2026 15:11:18 GMT</pubDate>
+      <title>Apple, Why Am I Asking Siri to Ask ChatGPT?</title>
+      <link>https://medium.com/@joshuaisaacguttman/apple-why-am-i-asking-siri-to-ask-chatgpt-da6cd07aba01?source=rss------accessibility-5</link>
+      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;I&amp;#x2019;m already talking to ChatGPT.&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@joshuaisaacguttman/apple-why-am-i-asking-siri-to-ask-chatgpt-da6cd07aba01?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid>https://medium.com/p/da6cd07aba01</guid>
+      <pubDate>Thu, 17 Dec 2026 14:24:21 GMT</pubDate>
     </item>
     <item>
-      <title>The Accessibility of Artificial Intelligence and Creativity</title>
-      <link>https://medium.com/@claireberrigan17/the-accessibility-of-artificial-intelligence-and-creativity-295fb874144a?source=rss------accessibility-5</link>
-      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;There is a lot of negativity around people who use AI, especially those who use it to make music and image design&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@claireberrigan17/the-accessibility-of-artificial-intelligence-and-creativity-295fb874144a?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid>https://medium.com/p/295fb874144a</guid>
-      <pubDate>Wed, 16 Dec 2026 14:57:48 GMT</pubDate>
+      <title>Linked Web Storage: towards a more decentralized web</title>
+      <link>https://www.w3.org/blog/2026/linked-web-storage-towards-a-more-decentralized-web/</link>
+      <description>The W3C Linked Web Storage Working Group has just been rechartered. The group is building, among other things, on the experience of the Solid project, which was started in the mid 2010s by Tim Berners-Lee. The mission of this working group is to enable the development of web applications where data storage, authentication, access control, and application logic are all loosely coupled.</description>
+      <guid>https://www.w3.org/blog/2026/linked-web-storage-towards-a-more-decentralized-web/</guid>
+      <pubDate>Thu, 17 Dec 2026 14:14:00 +0000</pubDate>
     </item>
     <item>
-      <title>Tourism Ch’illiwack: Game Changer</title>
-      <link>https://medium.com/@topbosstalk/tourism-chilliwack-game-changer-506bbeb48da9?source=rss------accessibility-5</link>
-      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/@topbosstalk/tourism-chilliwack-game-changer-506bbeb48da9?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/700/0*pTJ_RYbTToGenvCZ&quot; width=&quot;700&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;What an adaptive bike ride reveals about why travellers stay&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@topbosstalk/tourism-chilliwack-game-changer-506bbeb48da9?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid>https://medium.com/p/506bbeb48da9</guid>
-      <pubDate>Wed, 16 Dec 2026 14:31:01 GMT</pubDate>
+      <title>A PDF Looks Correct but Its Text Cannot Be Selected</title>
+      <link>https://medium.com/@thewiredkontent/a-pdf-looks-correct-but-its-text-cannot-be-selected-3fc11d3d8f23?source=rss------accessibility-5</link>
+      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;A PDF can look like a neat document and behave like a photograph. You open it, drag across a sentence, and select nothing. Search cannot&amp;#x2026;&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@thewiredkontent/a-pdf-looks-correct-but-its-text-cannot-be-selected-3fc11d3d8f23?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid>https://medium.com/p/3fc11d3d8f23</guid>
+      <pubDate>Thu, 17 Dec 2026 13:31:02 GMT</pubDate>
     </item>
     <item>
-      <title>Design System Governance: Operational Best Practices</title>
-      <link>https://medium.com/@kanikashridhar.heloix/design-system-governance-operational-best-practices-566e71089a4e?source=rss------accessibility-5</link>
-      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/@kanikashridhar.heloix/design-system-governance-operational-best-practices-566e71089a4e?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/600/0*kZrpQo3skpR1aV9B&quot; width=&quot;600&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;Design system governance best practices a small team will actually follow&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@kanikashridhar.heloix/design-system-governance-operational-best-practices-566e71089a4e?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid>https://medium.com/p/566e71089a4e</guid>
-      <pubDate>Wed, 16 Dec 2026 14:00:10 GMT</pubDate>
+      <title>The Silver Standard: Why Your Grandma’s Banking App Deserves Better Than Your Design Team</title>
+      <link>https://medium.com/@andrew.m.eliot.wong/the-silver-standard-why-your-grandmas-banking-app-deserves-better-than-your-design-team-257bbd0877a9?source=rss------accessibility-5</link>
+      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/@andrew.m.eliot.wong/the-silver-standard-why-your-grandmas-banking-app-deserves-better-than-your-design-team-257bbd0877a9?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/1920/1*94AR8D3u_SBwf5OcNNVvYA.png&quot; width=&quot;1920&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;A semi-rant in five parts, brought to you by someone who actually shipped a product for seniors and lived to bill for it.&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@andrew.m.eliot.wong/the-silver-standard-why-your-grandmas-banking-app-deserves-better-than-your-design-team-257bbd0877a9?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid>https://medium.com/p/257bbd0877a9</guid>
+      <pubDate>Thu, 17 Dec 2026 13:11:08 GMT</pubDate>
     </item>
     <item>
-      <title>Automated Accessibility Testing Tools for Menus and Modals</title>
-      <link>https://colin-p.medium.com/automated-accessibility-testing-tools-for-menus-and-modals-38bdd493a40d?source=rss------accessibility-5</link>
-      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://colin-p.medium.com/automated-accessibility-testing-tools-for-menus-and-modals-38bdd493a40d?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/1778/1*Qnlt28rQ6OlKJ-u_ojQGjQ.png&quot; width=&quot;1778&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;Automated accessibility testing tools compared from open menus to modals, and how easily a developer can reproduce each finding.&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://colin-p.medium.com/automated-accessibility-testing-tools-for-menus-and-modals-38bdd493a40d?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid>https://medium.com/p/38bdd493a40d</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:39 GMT</pubDate>
+      <title>Dark Mode by Contrast: Your Light-Mode 400 Passes on the Page and Fails in the Dropdown</title>
+      <link>https://medium.com/@findutils/dark-mode-by-contrast-your-light-mode-400-passes-on-the-page-and-fails-in-the-dropdown-aa33245516f8?source=rss------accessibility-5</link>
+      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/@findutils/dark-mode-by-contrast-your-light-mode-400-passes-on-the-page-and-fails-in-the-dropdown-aa33245516f8?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/1280/1*mGy6B_zcyxfHp1IECMGuIQ.jpeg&quot; width=&quot;1280&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;A color ramp solved for contrast on white flips on a dark background: 600 drops from 4.60 to 3.83 on #111827, and 500 rises from 3.10 to&amp;#x2026;&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@findutils/dark-mode-by-contrast-your-light-mode-400-passes-on-the-page-and-fails-in-the-dropdown-aa33245516f8?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid>https://medium.com/p/aa33245516f8</guid>
+      <pubDate>Thu, 17 Dec 2026 12:55:46 GMT</pubDate>
     </item>
     <item>
-      <title>Happy 101st birthday. Please enter a valid date of birth</title>
-      <link>https://medium.com/@davidhiggsconsulting/happy-101st-birthday-please-enter-a-valid-date-of-birth-11d247f2361b?source=rss------accessibility-5</link>
-      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/@davidhiggsconsulting/happy-101st-birthday-please-enter-a-valid-date-of-birth-11d247f2361b?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/1774/1*LLtPOKFhCltZTH37NIvwoA.png&quot; width=&quot;1774&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;Exploring age bias, human longevity and the assumptions buried in our software.&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@davidhiggsconsulting/happy-101st-birthday-please-enter-a-valid-date-of-birth-11d247f2361b?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid>https://medium.com/p/11d247f2361b</guid>
-      <pubDate>Wed, 16 Dec 2026 12:47:23 GMT</pubDate>
+      <title>Hancom Launches OpenDataLoader Accessure as Open Source Worldwide to Auto-Tag PDFs for…</title>
+      <link>https://medium.com/@opendataloader/hancom-launches-opendataloader-accessure-as-open-source-worldwide-to-auto-tag-pdfs-for-09a93d9f75ff?source=rss------accessibility-5</link>
+      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/@opendataloader/hancom-launches-opendataloader-accessure-as-open-source-worldwide-to-auto-tag-pdfs-for-09a93d9f75ff?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/2600/1*uRliCySEA49R2k7pIzVDHw.png&quot; width=&quot;4800&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;Highlights&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@opendataloader/hancom-launches-opendataloader-accessure-as-open-source-worldwide-to-auto-tag-pdfs-for-09a93d9f75ff?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid>https://medium.com/p/09a93d9f75ff</guid>
+      <pubDate>Thu, 17 Dec 2026 12:33:50 GMT</pubDate>
     </item>
     <item>
-      <title>Smart Glasses as a Christmas Gift: 7 Questions to Ask Before You Buy</title>
-      <link>https://medium.com/@giovannacarpi92/smart-glasses-as-a-christmas-gift-7-questions-to-ask-before-you-buy-5c720015088e?source=rss------accessibility-5</link>
-      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/@giovannacarpi92/smart-glasses-as-a-christmas-gift-7-questions-to-ask-before-you-buy-5c720015088e?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/1500/1*xUkXzZ8WEJNJOXvaiLgsAg.jpeg&quot; width=&quot;1500&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;I run AI Eyewear in Z&amp;#xfc;rich, a showroom that sells Even Realities smart glasses, so I am not neutral. I wrote this with help from an AI&amp;#x2026;&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@giovannacarpi92/smart-glasses-as-a-christmas-gift-7-questions-to-ask-before-you-buy-5c720015088e?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid>https://medium.com/p/5c720015088e</guid>
-      <pubDate>Wed, 16 Dec 2026 11:58:56 GMT</pubDate>
+      <title>Manual vs Automated Accessibility Testing: What to Use</title>
+      <link>https://medium.com/@vinitawrites/manual-vs-automated-accessibility-testing-what-to-use-1960861a80f6?source=rss------accessibility-5</link>
+      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/@vinitawrites/manual-vs-automated-accessibility-testing-what-to-use-1960861a80f6?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/887/1*1KRYOAzfd0xucgZY2RQDJw.png&quot; width=&quot;887&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;Your scan reports zero errors. Does that mean everyone can use your website? Not necessarily. A tool may confirm that every image has an&amp;#x2026;&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@vinitawrites/manual-vs-automated-accessibility-testing-what-to-use-1960861a80f6?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid>https://medium.com/p/1960861a80f6</guid>
+      <pubDate>Thu, 17 Dec 2026 12:28:01 GMT</pubDate>
     </item>
     <item>
-      <title>Does the buyer know their quote request went through?</title>
-      <link>https://medium.com/@riseklix/does-the-buyer-know-their-quote-request-went-through-dc0dbacc37b4?source=rss------accessibility-5</link>
-      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/@riseklix/does-the-buyer-know-their-quote-request-went-through-dc0dbacc37b4?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/1672/1*HP8M3TBm7VmizkWG86xZ6w.jpeg&quot; width=&quot;1672&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;The first check on an agency-built contact form is what happens after Submit.&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@riseklix/does-the-buyer-know-their-quote-request-went-through-dc0dbacc37b4?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid>https://medium.com/p/dc0dbacc37b4</guid>
-      <pubDate>Wed, 16 Dec 2026 10:19:01 GMT</pubDate>
+      <title>How to Make Digital Content Accessible: A Practical Guide</title>
+      <link>https://medium.com/@vinitawrites/how-to-make-digital-content-accessible-a-practical-guide-50b3de2a44cc?source=rss------accessibility-5</link>
+      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/@vinitawrites/how-to-make-digital-content-accessible-a-practical-guide-50b3de2a44cc?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/935/1*WDMF5NV_9Y2Q4cLwqjT4SA.png&quot; width=&quot;935&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;Imagine publishing a polished report, a helpful video and a clear web page, only to learn that some of your audience cannot use any of&amp;#x2026;&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@vinitawrites/how-to-make-digital-content-accessible-a-practical-guide-50b3de2a44cc?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid>https://medium.com/p/50b3de2a44cc</guid>
+      <pubDate>Thu, 17 Dec 2026 12:12:14 GMT</pubDate>
     </item>
     <item>
-      <title>We audited our own website against WCAG 2.2 AA: what we found and fixed</title>
-      <link>https://medium.com/@orionweb.uk/we-audited-our-own-website-against-wcag-2-2-aa-what-we-found-and-fixed-2b1a9aba2770?source=rss------accessibility-5</link>
-      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/@orionweb.uk/we-audited-our-own-website-against-wcag-2-2-aa-what-we-found-and-fixed-2b1a9aba2770?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/1200/0*UT5kz1kkflo6gNNq.png&quot; width=&quot;1200&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;A clean automated report, then 111 findings from a closer review. The ones that mattered most were the ones no tool could see.&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@orionweb.uk/we-audited-our-own-website-against-wcag-2-2-aa-what-we-found-and-fixed-2b1a9aba2770?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <guid>https://medium.com/p/2b1a9aba2770</guid>
-      <pubDate>Wed, 16 Dec 2026 10:09:47 GMT</pubDate>
+      <title>Travel Without Boundaries: Why Universal Accessibility Is the Smartest Investment in Global Tourism</title>
+      <link>https://medium.com/@waheedhasan/travel-without-boundaries-why-universal-accessibility-is-the-smartest-investment-in-global-tourism-46aa6fe0bcc9?source=rss------accessibility-5</link>
+      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-image&quot;&gt;&lt;a href=&quot;https://medium.com/@waheedhasan/travel-without-boundaries-why-universal-accessibility-is-the-smartest-investment-in-global-tourism-46aa6fe0bcc9?source=rss------accessibility-5&quot;&gt;&lt;img src=&quot;https://cdn-images-1.medium.com/max/1600/1*DaS5Vj_FacI1R4bipfNCAg.png&quot; width=&quot;1600&quot; /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;Insights following UN Tourism&amp;#x2019;s regional dialogue on accessible tourism, and practical lessons from documenting travel and public&amp;#x2026;&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@waheedhasan/travel-without-boundaries-why-universal-accessibility-is-the-smartest-investment-in-global-tourism-46aa6fe0bcc9?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid>https://medium.com/p/46aa6fe0bcc9</guid>
+      <pubDate>Thu, 17 Dec 2026 11:18:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Your Business Name Is the Word Automatic Captions Get Wrong</title>
+      <link>https://medium.com/@ethancarter_ca/your-business-name-is-the-word-automatic-captions-get-wrong-f3cd6f0f242d?source=rss------accessibility-5</link>
+      <description>&lt;div class=&quot;medium-feed-item&quot;&gt;&lt;p class=&quot;medium-feed-snippet&quot;&gt;I work with CanadaFollowers.&lt;/p&gt;&lt;p class=&quot;medium-feed-link&quot;&gt;&lt;a href=&quot;https://medium.com/@ethancarter_ca/your-business-name-is-the-word-automatic-captions-get-wrong-f3cd6f0f242d?source=rss------accessibility-5&quot;&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <guid>https://medium.com/p/f3cd6f0f242d</guid>
+      <pubDate>Thu, 17 Dec 2026 10:39:30 GMT</pubDate>
+    </item>
+    <item>
+      <title>W3C Advisory Committee Elects Technical Architecture Group</title>
+      <link>https://www.w3.org/news/2026/w3c-advisory-committee-elects-technical-architecture-group/</link>
+      <description>The W3C Advisory Committee has elected five individuals to the W3C Technical Architecture Group (TAG).</description>
+      <guid>https://www.w3.org/news/2026/w3c-advisory-committee-elects-technical-architecture-group/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:54:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Accessibility Debt Of Vibe Coding</title>
+      <link>https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/</link>
+      <description>As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.</description>
+      <guid>https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>W3C invites implementations of Recognized Entities v1.0</title>
+      <link>https://www.w3.org/news/2026/w3c-invites-implementations-of-recognized-entities-v1-0/</link>
+      <description>This specification describes a data model with which one or more recognized entities, such as one or more persons and/or organizations, can be described as known to perform specific actions, such as issuing or verifying a verifiable credential.</description>
+      <guid>https://www.w3.org/news/2026/w3c-invites-implementations-of-recognized-entities-v1-0/</guid>
+      <pubDate>Thu, 17 Dec 2026 07:17:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>First Public Working Draft: CSS Spatial Layout Module Level 1</title>
+      <link>https://www.w3.org/news/2026/first-public-working-draft-css-spatial-layout-module-level-1/</link>
+      <description>This module introduces three-dimensional layout to the CSS rendering model.</description>
+      <guid>https://www.w3.org/news/2026/first-public-working-draft-css-spatial-layout-module-level-1/</guid>
+      <pubDate>Thu, 17 Dec 2026 06:59:00 +0000</pubDate>
     </item>
     <item>
       <title>Happy holidays from the World Wide Web Consortium!</title>
@@ -1143,20 +1178,6 @@ implies that &lt;strong&gt;at least one mode of operation is offered that enforc
       <pubDate>Mon, 24 Aug 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>First Public Working Draft: The Profiles Vocabulary</title>
-      <link>https://www.w3.org/news/2026/first-public-working-draft-the-profiles-vocabulary/</link>
-      <description>The Profiles Vocabulary is an RDF vocabulary created to allow the machine-readable description of profiles of specifications for information resources.</description>
-      <guid>https://www.w3.org/news/2026/first-public-working-draft-the-profiles-vocabulary/</guid>
-      <pubDate>Thu, 20 Aug 2026 05:44:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Group Note Draft: Web Sustainability Guidelines (WSG) Impact Ratings</title>
-      <link>https://www.w3.org/news/2026/group-note-draft-web-sustainability-guidelines-wsg-impact-ratings/</link>
-      <description>This document describes the impact ratings provided alongside Web Sustainability Guidelines (WSG).</description>
-      <guid>https://www.w3.org/news/2026/group-note-draft-web-sustainability-guidelines-wsg-impact-ratings/</guid>
-      <pubDate>Tue, 18 Aug 2026 07:59:00 +0000</pubDate>
-    </item>
-    <item>
       <title>My HTML boilerplate in 2026</title>
       <link>https://www.matuzo.at/blog/2026/html-boilerplate</link>
       <description>&lt;p&gt;Every element I use for the basic structure of a HTML document, with explanations why.&lt;/p&gt;&lt;p&gt;Five years ago, I shared the &lt;a href=&quot;/blog/html-boilerplate/&quot;&gt;HTML boilerplate I use&lt;/a&gt; for most of my projects. Since then, a lot has happened in HTML. It's time to give it an update.&lt;/p&gt;
@@ -1443,13 +1464,6 @@ This, of course, is only a standard minimal setup I use. Your needs and requirem
       <pubDate>Wed, 12 Aug 2026 16:28:11 +0000</pubDate>
     </item>
     <item>
-      <title>Updated W3C Recommendation: ARIA in HTML</title>
-      <link>https://www.w3.org/news/2026/updated-w3c-recommendation-aria-in-html/</link>
-      <description>This specification defines the authoring rules (author conformance requirements) for the use of Accessible Rich Internet Applications (WAI-ARIA) 1.2 and Digital Publishing WAI-ARIA Module 1.1 attributes on [HTML] elements.</description>
-      <guid>https://www.w3.org/news/2026/updated-w3c-recommendation-aria-in-html/</guid>
-      <pubDate>Tue, 11 Aug 2026 15:19:00 +0000</pubDate>
-    </item>
-    <item>
       <title>WOFF 1.0: a milestone on W3C’s journey of fonts on the web</title>
       <link>https://www.w3.org/blog/2026/woff-1-0-a-milestone-on-w3cs-journey-of-fonts-on-the-web/</link>
       <description>The anniversary of the first public release of Web Open Font Format (WOFF) is a very interesting historical milestone on the decades-long road of W3C’s work on fonts on the web.</description>
@@ -1462,13 +1476,6 @@ This, of course, is only a standard minimal setup I use. Your needs and requirem
       <description>This blog post is about incremental improvements by W3C's IT/Systems Operations Team that puts task force participation management directly in the hands of participants and chairs.</description>
       <guid>https://www.w3.org/blog/2026/task-force-participation-management/</guid>
       <pubDate>Fri, 24 Jul 2026 10:35:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Threat modeling age-based content restrictions: what we learned at EIC 2026</title>
-      <link>https://www.w3.org/blog/2026/threat-modeling-age-based-content-restrictions-what-we-learned-at-eic-2026/</link>
-      <description>At the European Identity and Cloud Conference (EIC 2026) in Berlin, we explored how Threat Modeling with LEGO® SERIOUS PLAY® can help uncover security, privacy, and human-rights threats in age-based content restriction systems. Starting from an Issuer-Holder-Verifier model, participants built harms such as exclusion, surveillance, profiling, and correlation, then mapped them back to flows, actors, and assumptions. The exercise showed how compliance choices can become Web architecture.</description>
-      <guid>https://www.w3.org/blog/2026/threat-modeling-age-based-content-restrictions-what-we-learned-at-eic-2026/</guid>
-      <pubDate>Mon, 20 Jul 2026 09:23:00 +0000</pubDate>
     </item>
     <item>
       <title>Link + Popover Navigation</title>
@@ -2206,14 +2213,6 @@ customElements.define(&quot;the-section&quot;, Section);&lt;/code&gt;&lt;/pre&gt
 &lt;p&gt;&lt;strong&gt;Update 25.05.26:&lt;/strong&gt; Added more tests.&lt;/p&gt;&lt;p&gt;My blog doesn't support comments yet, but you can reply via &lt;a href=&quot;mailto:blog@matuzo.at?subject=Comment+on+%E2%80%9CDon%27t+put+aria-label+on+generic+elements+like+divs%E2%80%9D&quot;&gt;blog@matuzo.at&lt;/a&gt;.&lt;/p&gt;</description>
       <guid>https://www.matuzo.at/blog/2026/aria-label-generic-elements</guid>
       <pubDate>2026-05-22T10:20:00+00:00</pubDate>
-    </item>
-    <item>
-      <title>Weekly Reading List May 18 2026</title>
-      <link>https://www.tpgi.com/weekly-reading-list-may-18-2026/</link>
-      <description>&lt;p&gt;A weekly roundup of links to digital accessibility industry news, posted every Monday. Compiled by Ricky Onsman.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://www.tpgi.com/weekly-reading-list-may-18-2026/&quot;&gt;Weekly Reading List May 18 2026&lt;/a&gt; appeared first on &lt;a href=&quot;https://www.tpgi.com&quot;&gt;TPGi — a Vispero company&lt;/a&gt;.&lt;/p&gt;</description>
-      <guid>https://www.tpgi.com/?p=10868</guid>
-      <pubDate>Mon, 18 May 2026 12:38:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
