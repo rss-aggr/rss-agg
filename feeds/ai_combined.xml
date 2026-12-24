@@ -3,7 +3,14 @@
     <title>AI Combined Feed</title>
     <link>https://github.com</link>
     <description>Combined feed: AI Combined Feed</description>
-    <lastBuildDate>Wed, 23 Dec 2026 18:02:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:52:03 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐</title>
+      <link>https://tldr.tech/ai/2026-12-24</link>
+      <description/>
+      <guid>https://tldr.tech/ai/2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Quoting Boris Cherny</title>
       <link>https://simonwillison.net/2026/Dec/23/boris-cherny/</link>
@@ -937,13 +944,6 @@ A video introduction to &lt;a href=&quot;https://agent.datasette.io/&quot;&gt;Da
     &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/generative-ai&quot;&gt;generative-ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/llms&quot;&gt;llms&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/claude&quot;&gt;claude&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/ai-misuse&quot;&gt;ai-misuse&lt;/a&gt;&lt;/p&gt;</description>
       <guid>https://simonwillison.net/2026/Nov/26/jack-despain-zhou/</guid>
       <pubDate>2026-11-26T15:09:31+00:00</pubDate>
-    </item>
-    <item>
-      <title>Opus 5.6 testing 🤖, OpenAI private Inference 🔒, Jev is probably Qwen 📝</title>
-      <link>https://tldr.tech/ai/2026-11-26</link>
-      <description/>
-      <guid>https://tldr.tech/ai/2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Quoting Scott Aaronson</title>
