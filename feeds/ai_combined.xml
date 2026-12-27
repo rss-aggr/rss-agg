@@ -3,7 +3,25 @@
     <title>AI Combined Feed</title>
     <link>https://github.com</link>
     <description>Combined feed: AI Combined Feed</description>
-    <lastBuildDate>Sat, 26 Dec 2026 16:55:57 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:27:52 +0000</lastBuildDate>
+    <item>
+      <title>Endings and Beginnings</title>
+      <link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</link>
+      <description>&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/&quot;&gt;Endings and Beginnings&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.&lt;/p&gt;
+&lt;p&gt;I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...]&lt;/p&gt;
+&lt;p&gt;The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first.&lt;/p&gt;
+&lt;p&gt;Many of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place.&lt;/p&gt;
+&lt;p&gt;And precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that conversation were part of it.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+
+    &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/armin-ronacher&quot;&gt;armin-ronacher&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/open-source&quot;&gt;open-source&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/generative-ai&quot;&gt;generative-ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/llms&quot;&gt;llms&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/coding-agents&quot;&gt;coding-agents&lt;/a&gt;&lt;/p&gt;</description>
+      <guid>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</guid>
+      <pubDate>2026-12-27T11:54:04+00:00</pubDate>
+    </item>
     <item>
       <title>Quoting Sholto Douglas, Anthropic</title>
       <link>https://simonwillison.net/2026/Dec/26/sholto-douglas/</link>
@@ -1018,26 +1036,6 @@ In June I wrote about how &lt;a href=&quot;https://simonwillison.net/2026/Jun/11
         &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/game-design&quot;&gt;game-design&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/my-talks&quot;&gt;my-talks&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/generative-ai&quot;&gt;generative-ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/llms&quot;&gt;llms&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/annotated-talks&quot;&gt;annotated-talks&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/coding-agents&quot;&gt;coding-agents&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/claude-code&quot;&gt;claude-code&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/codex&quot;&gt;codex&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/claude-mythos-fable&quot;&gt;claude-mythos-fable&lt;/a&gt;&lt;/p&gt;</description>
       <guid>https://simonwillison.net/2026/Nov/24/llm-inflection-points/</guid>
       <pubDate>2026-11-24T23:02:07+00:00</pubDate>
-    </item>
-    <item>
-      <title>GPT 6.2 Astra Solves a Historical Mystery</title>
-      <link>https://simonwillison.net/2026/Nov/24/astra-historical-mystery/</link>
-      <description>&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical&quot;&gt;GPT 6.2 Astra Solves a Historical Mystery&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-Here's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;With only minimal prompting, GPT-6.2 Astra was able to autonomously identify the creator of an anonymous 1808 sketchbook held at &lt;a href=&quot;https://beinecke.library.yale.edu/&quot;&gt;Yale’s Beinecke Library&lt;/a&gt;. It did so extremely quickly (in just 22 minutes), using publicly available primary and secondary sources. To do so, it discovered a little known source in a paper archive, predicted that it would prove its hypothesis if examined and, in the end, it did. Not only that, but this new source turns out to be a major find on its own that will be of significant interest to both Canadian and fur trade historians.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;Here's &lt;a href=&quot;https://collections.library.yale.edu/catalog/32369099&quot;&gt;the digitized sketchbook&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Astra found a diary reference reference to a visit by the vicomte de Chabot dated five days before a date mentioned in the sketchbook at a nearby river, and suggested that Chabot's journal of his travels (only available by order from Cleveland State University) might confirm that the sketchbook was his work.&lt;/p&gt;
-&lt;p&gt;Are historians due for a round of &lt;a href=&quot;https://simonwillison.net/tags/deep-blue/&quot;&gt;Deep Blue&lt;/a&gt;? Mark thinks it will be mild:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;But if the experience of mathematics is any guide, we can also anticipate that sometime next spring or summer we’ll face a sort of crisis of confidence as we struggle to understand how to respond to agentic systems that can do things human historians cannot. To be fair, that crisis will almost certainly be less profound for us than it is for math. The problem in mathematics, of course, is that solving hard math problems was the whole game. Historians, on the other hand, constantly reinterpret the past in light of an evolving present; we don’t chase a single universal truth. We also (in the ideal at least) write books and articles that are closer to works of philosophy and literature than they are to scientific tracts. Humanity is thus something of a requirement for the production of historical literature.&lt;/p&gt;
-&lt;/blockquote&gt;
-
-
-    &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/history&quot;&gt;history&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/generative-ai&quot;&gt;generative-ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/llms&quot;&gt;llms&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/ai-assisted-search&quot;&gt;ai-assisted-search&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/deep-blue&quot;&gt;deep-blue&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/gpt-6-astra&quot;&gt;gpt-6-astra&lt;/a&gt;&lt;/p&gt;</description>
-      <guid>https://simonwillison.net/2026/Nov/24/astra-historical-mystery/</guid>
-      <pubDate>2026-11-24T16:53:59+00:00</pubDate>
     </item>
     <item>
       <title>Jensen Huang’s Nvidia legacy, Claude Fable 5.2 and Anthropic’s IPO, World Labs Releases Atlas to Developers</title>
