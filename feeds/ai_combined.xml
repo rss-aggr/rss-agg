@@ -3,7 +3,14 @@
     <title>AI Combined Feed</title>
     <link>https://github.com</link>
     <description>Combined feed: AI Combined Feed</description>
-    <lastBuildDate>Mon, 28 Dec 2026 21:37:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:59:09 +0000</lastBuildDate>
+    <item>
+      <title>DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠</title>
+      <link>https://tldr.tech/ai/2026-12-29</link>
+      <description/>
+      <guid>https://tldr.tech/ai/2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️</title>
       <link>https://tldr.tech/ai/2026-12-28</link>
@@ -850,13 +857,6 @@ A video introduction to &lt;a href=&quot;https://agent.datasette.io/&quot;&gt;Da
     &lt;p&gt;Tags: &lt;a href=&quot;https://simonwillison.net/tags/ai&quot;&gt;ai&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/grok&quot;&gt;grok&lt;/a&gt;, &lt;a href=&quot;https://simonwillison.net/tags/cursor&quot;&gt;cursor&lt;/a&gt;&lt;/p&gt;</description>
       <guid>https://simonwillison.net/2026/Dec/1/josh-dunsterville/</guid>
       <pubDate>2026-12-01T16:10:18+00:00</pubDate>
-    </item>
-    <item>
-      <title>OpenAI’s manifestos 📜, Anthropic delays pretraining ⏳, Google flips Anthropic 📈</title>
-      <link>https://tldr.tech/ai/2026-12-01</link>
-      <description/>
-      <guid>https://tldr.tech/ai/2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Lenny's Podcast: Coding is solved—now what do we do?</title>
