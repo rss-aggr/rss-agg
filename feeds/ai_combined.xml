@@ -3,7 +3,14 @@
     <title>AI Combined Feed</title>
     <link>https://github.com</link>
     <description>Combined feed: AI Combined Feed</description>
-    <lastBuildDate>Wed, 30 Dec 2026 23:36:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:55:19 +0000</lastBuildDate>
+    <item>
+      <title>Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨</title>
+      <link>https://tldr.tech/ai/2026-12-31</link>
+      <description/>
+      <guid>https://tldr.tech/ai/2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Quoting Helen Toner</title>
       <link>https://simonwillison.net/2026/Dec/30/helen-toner/</link>
@@ -1010,13 +1017,6 @@ A video introduction to &lt;a href=&quot;https://agent.datasette.io/&quot;&gt;Da
       <description/>
       <guid>https://tldr.tech/ai/2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Gemini 4 Live 🎙️, Jeff Dean’s $1.2B raise 💰, MCP filesystems 🌐</title>
-      <link>https://tldr.tech/ai/2026-12-03</link>
-      <description/>
-      <guid>https://tldr.tech/ai/2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Joint statement on transition to post-quantum cryptography</title>
